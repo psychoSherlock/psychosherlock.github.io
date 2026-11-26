@@ -1,0 +1,2 @@
+const a=`{"url":"https://www.kali.org/tools/hashcat/","icon":"skills/hashcat-logo.png"}
+`;export{a as default};
